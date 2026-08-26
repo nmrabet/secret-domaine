@@ -1,0 +1,1 @@
+import {createFileRoute} from "@tanstack/react-router";import {AdminPage} from "@/pages/AdminPage";export const Route=createFileRoute("/admin/$")({component:()=>{const {_splat=""}=Route.useParams();return <AdminPage path={`/admin/${_splat}`}/>}});

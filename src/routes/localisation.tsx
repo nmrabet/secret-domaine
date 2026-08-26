@@ -1,0 +1,1 @@
+import {createFileRoute} from "@tanstack/react-router";import {PublicLayout} from "@/components/site/SiteShell";import {LocationPage} from "@/pages/PublicPages";export const Route=createFileRoute("/localisation")({component:()=> <PublicLayout solidHeader><LocationPage/></PublicLayout>});

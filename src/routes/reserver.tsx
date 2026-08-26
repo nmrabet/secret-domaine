@@ -1,0 +1,1 @@
+import {createFileRoute} from "@tanstack/react-router";import {BookingPage} from "@/pages/BookingPage";export const Route=createFileRoute("/reserver")({component:BookingPage});

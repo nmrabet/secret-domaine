@@ -1,0 +1,1 @@
+import {createFileRoute} from "@tanstack/react-router";import {PublicLayout} from "@/components/site/SiteShell";import {LegalPage} from "@/pages/PublicPages";export const Route=createFileRoute("/mentions-legales")({component:()=> <PublicLayout solidHeader><LegalPage kind="legal"/></PublicLayout>});
